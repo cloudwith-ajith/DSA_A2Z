@@ -2,7 +2,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-/**
+/** 
  * Helper recursive function to find all subsequences whose elements sum up to 'k'.
  * 
  * @param index : Current position we are checking in the input array 'arr'
