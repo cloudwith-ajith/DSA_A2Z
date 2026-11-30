@@ -68,3 +68,6 @@ int main() {
     
     return 0;
 }
+
+ // the time complexity of the code is O(2^target * k)
+// the space complexity of the code is O(k * n)
