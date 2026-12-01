@@ -55,3 +55,6 @@ int main() {
 
     return 0;
 }
+
+// The Time complexity of the code is O(2^n log(2^n))
+// The space complexity of the code is O(2 ^ n)
