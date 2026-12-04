@@ -14,7 +14,7 @@ void backtrack(int index, string digits, string current, vector<string> &ans, un
     if (index == digits.length()) {
         ans.push_back(current);
         return;
-    }   
+    }     
 
     // Look up the string of letters mapped to the current digit (e.g., '3' -> "def")
     string letters = numbermap[digits[index]];
