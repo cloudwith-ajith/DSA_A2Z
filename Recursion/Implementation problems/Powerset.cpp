@@ -7,7 +7,7 @@ vector<vector<int>> subsets(vector<int> arr) {
     
     // Total number of subsets is 2^n. 
     // Left-shifting 1 by n (1 << n) is a fast way to compute 2^n.
-    int total = 1 << n;
+    int total = 1 << n;  
 
     // 2D vector to store all generated subsets
     vector<vector<int>> ans;
