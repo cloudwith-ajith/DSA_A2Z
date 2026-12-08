@@ -2,7 +2,7 @@
 using namespace std;
 
 /* 
- * PROBLEM: Combination Sum (Unlimited Supply)  
+ * PROBLEM: Combination Sum (Unlimited Supply)     
  * Given an array of distinct integers 'arr' and a 'target' sum, find all unique 
  * combinations where the chosen numbers sum up to 'target'. 
  * Note: The same number may be chosen an unlimited number of times.
