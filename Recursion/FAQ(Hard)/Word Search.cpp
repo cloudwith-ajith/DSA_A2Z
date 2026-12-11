@@ -3,9 +3,6 @@
 //• The Restriction. You cannot use the same grid cell more than once in a single path.
 //• Core Approach (DFS + Backtracking). Since the word can start anywhere, we scan the grid for the first letter. Whenever we find a match, we launch a Depth-First Search (DFS) to explore all four directions. If a path hits a dead end, we backtrack (undo our step) so other paths can still use those cells.
 
-
-
-
 #include <bits/stdc++.h>
 using namespace std;
 
