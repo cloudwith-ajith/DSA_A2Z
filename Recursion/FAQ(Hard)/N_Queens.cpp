@@ -69,3 +69,7 @@ int main() {
     }
     return 0;
 }
+
+
+// the time complexiyt of the code is O(N!)
+// thw sapce complexity of the code is O(n^2)
