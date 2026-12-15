@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-// Recursive backtracking function to place queens column by column
+// Recursive backtracking function to place queens column by column   
 void back_track(int cols, vector<string> &board, vector<vector<string>> &ans,    
                 vector<bool> &col, vector<bool> &lower_diagonal, vector<bool> &upper_diagonal, int n) {
     
