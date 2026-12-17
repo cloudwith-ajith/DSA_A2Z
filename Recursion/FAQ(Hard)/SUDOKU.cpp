@@ -59,7 +59,7 @@ bool solve(vector<vector<char>> &board) {
         }
     }
 
-    return true; // All cells filled validly
+    return true; // All cells filled validly 
 }
 
 // Helper function to print the 9x9 board to the console
