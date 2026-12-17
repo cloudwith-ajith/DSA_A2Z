@@ -14,7 +14,7 @@ bool isVaild(vector<vector<char>> &board, int row, int col, char k) {
         // 2. Check the entire column (scanning rows 0 to 8, fixed column)
         if (board[i][col] == k) {
             return false;
-        }
+        }   
 
         // 3. Check the 3x3 subgrid:
         //    - 3 * (row / 3) finds the starting row (0, 3, or 6) of the current 3x3 box.
