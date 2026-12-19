@@ -10,7 +10,7 @@ void back_track(int cols, vector<string> &board, vector<vector<string>> &ans,
         ans.push_back(board); // Save the current valid board configuration
         return;               // Backtrack to find other possible solutions
     }
-  
+     
     // Try placing a queen in every 'row' of the current column ('cols')   
     for (int row = 0; row < n; row++) {
         
