@@ -1,7 +1,7 @@
 #include <iostream>
 #include <vector>
 
-using namespace std;
+using namespace std;  
 
 // Checks if placing digit 'k' at board[row][col] follows Sudoku rules
 bool isVaild(vector<vector<char>> &board, int row, int col, char k) {
