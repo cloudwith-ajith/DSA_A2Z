@@ -3,7 +3,7 @@
 
 using namespace std;  
 
-// Checks if placing digit 'k' at board[row][col] follows Sudoku rules
+// Checks if placing digit 'k' at board[row][col] follows Sudoku rules  
 bool isVaild(vector<vector<char>> &board, int row, int col, char k) {
     for (int i = 0; i < 9; i++) {
         // 1. Check the entire row (fixed row, scanning columns 0 to 8)
