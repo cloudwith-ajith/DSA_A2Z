@@ -15,7 +15,7 @@ void back_track(string &num, int target, int index, long currentval, long preOpe
         if (i > index && num[index] == '0') {
             break;   
         }
-        
+           
         string current_str = num.substr(index, i - index + 1);
         long curr_num = stol(current_str); // Renamed to avoid shadowing currentval
 
