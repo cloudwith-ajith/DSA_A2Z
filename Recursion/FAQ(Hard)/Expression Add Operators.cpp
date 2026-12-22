@@ -13,7 +13,7 @@ void back_track(string &num, int target, int index, long currentval, long preOpe
     for (int i = index; i < num.length(); i++) {
         // Avoid leading zeros
         if (i > index && num[index] == '0') {
-            break;
+            break;   
         }
         
         string current_str = num.substr(index, i - index + 1);
