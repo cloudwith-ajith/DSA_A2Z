@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-int power_function(int num, int mul) {
+int power_function(int num, int mul) {  
     // Base case: anything to the power of 0 is 1
     if (mul == 0) {
         return 1;
