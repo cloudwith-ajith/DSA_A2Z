@@ -9,7 +9,7 @@ int power_function(int num, int mul) {
     
     // Recursive step: num * num^(mul - 1)
     return num * power_function(num, mul - 1);
-}
+}  
 
 int main() {
     int num = 2;
